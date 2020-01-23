@@ -1,1 +1,1 @@
-Welcome to the CS5560_CharanTejThota_ICPSubmission wiki!
+CS5560 Knowledge Discovery and Management
