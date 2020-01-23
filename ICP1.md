@@ -2,6 +2,7 @@
 **Steps to create Scala project**
 1. Create Scala Project with SBT tool
 2. Add dependency as Scala core.
+3. Wait for the SBT build tool to build the system.
 
 **clone the git repository and then execute following commands**  
 1. git add .  
