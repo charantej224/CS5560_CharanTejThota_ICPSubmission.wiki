@@ -14,7 +14,7 @@ Coreference resolution is the task of finding all expressions that refer to the 
 * spacy module.  
 
 ### Challenges  
-1.Generate the following NLP tasks for the following sentence manually  
+_**1.Generate the following NLP tasks for the following sentence manually**_  
 <br/>
 **Input:**  
 a.The dog saw John in the park  
@@ -32,16 +32,16 @@ c.Co-reference resolution system
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/ICP2_12.png)
 <br/>
 
-2. Create an NLP project for the following tasks using CoreNLPInput: <br/>
-**Input:** <br/>
-Choose Dataset from the web (a text file)<br/>
-**NLP Tasks:**<br/>
-a.Part-of-speech (POS) tagger<br/>
-b.Named entity recognizer (NER)<br/>
-c.Co-reference resolution systemd.Sentiment Analysis<br/>
+_**2. Create an NLP project for the following tasks using CoreNLPInput:**_  
+**Input:**  
+Choose Dataset from the web (a text file)  
+**NLP Tasks:**  
+a.Part-of-speech (POS) tagger  
+b.Named entity recognizer (NER)  
+c.Co-reference resolution systemd.Sentiment Analysis  
 
-**Source Code:**<br/>
-**Results:**<br/>
+**Source Code:**  
+**Results:**  
 ### Limitations Observed:  
 * Computing has been issue for running corenlp.  
 
