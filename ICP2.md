@@ -33,15 +33,19 @@ c.Co-reference resolution system
 <br/>
 
 _**2. Create an NLP project for the following tasks using CoreNLPInput:**_  
+<br/>
 **Input:**  
 Choose Dataset from the web (a text file)  
+<br/>
 **NLP Tasks:**  
 a.Part-of-speech (POS) tagger  
 b.Named entity recognizer (NER)  
 c.Co-reference resolution systemd.Sentiment Analysis  
-
+<br/>
 **Source Code:**  
+<br/>
 **Results:**  
+<br/>
 ### Limitations Observed:  
 * Computing has been issue for running corenlp.  
 
