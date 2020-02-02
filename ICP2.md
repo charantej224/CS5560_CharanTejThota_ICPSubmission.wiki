@@ -13,6 +13,21 @@ Coreference resolution is the task of finding all expressions that refer to the 
 * stanford corenlp module  
 * spacy module.  
 
+### Challenges  
+1.Generate the following NLP tasks for the following sentence manually  
+<br/>
+**Input:**  
+a.The dog saw John in the park  
+b.The little bear saw the fine fat trout in the rocky brook  
+<br/>
+**NLP Tasks:**  
+a.Part-of-speech(POS) tagger  
+b.Named entity recognizer (NER)  
+c.Co-reference resolution system  
+<br/>
+**Source Code:**<br/>
+
+**Results:**<br/>
 
 ### Limitations Observed:  
 * Computing has been issue for running corenlp.  
