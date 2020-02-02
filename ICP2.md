@@ -1,7 +1,20 @@
-Topics Covered:
-1. Parts of speech Tagging  
+**Name : Charan Tej Thota**  
+**Class ID : 14**  
+
+### ICP 2 Modules:
+**1. Parts of speech Tagging**  
  POS tagging is the process of marking up a word in a text (corpus) as corresponding to a particular part of speech,[1] based on both its definition and its context—i.e., its relationship with adjacent and related words in a phrase, sentence, or paragraph  
-2. Name Entity recognizer  
+**2. Name Entity recognizer**  
 Named entity recognition (NER)is probably the first step towards information extraction that seeks to locate and classify named entities in text into pre-defined categories such as the names of persons, organizations, locations, expressions of times, quantities, monetary values, percentages  
-3. Co-reference resolution   
+**3. Co-reference resolution**   
 Coreference resolution is the task of finding all expressions that refer to the same entity in a text. It is an important step for a lot of higher level NLP tasks that involve natural language understanding such as document summarization, question answering, and information extraction.  
+
+### Installations Required:  
+* stanford corenlp module  
+* spacy module.  
+
+
+### Limitations Observed:  
+* Computing has been issue for running corenlp.  
+
+
