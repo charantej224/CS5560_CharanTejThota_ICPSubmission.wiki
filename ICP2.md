@@ -31,6 +31,17 @@ c.Co-reference resolution system
 **Results:**<br/>
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/ICP2_12.png)
 <br/>
+
+2. Create an NLP project for the following tasks using CoreNLPInput: <br/>
+**Input:** <br/>
+Choose Dataset from the web (a text file)<br/>
+**NLP Tasks:**<br/>
+a.Part-of-speech (POS) tagger<br/>
+b.Named entity recognizer (NER)<br/>
+c.Co-reference resolution systemd.Sentiment Analysis<br/>
+
+**Source Code:**<br/>
+**Results:**<br/>
 ### Limitations Observed:  
 * Computing has been issue for running corenlp.  
 
