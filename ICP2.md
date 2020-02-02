@@ -26,9 +26,11 @@ b.Named entity recognizer (NER)
 c.Co-reference resolution system  
 <br/>
 **Source Code:**<br/>
-
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/ICP2_11.png)
+<br/>
 **Results:**<br/>
-
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/ICP2_12.png)
+<br/>
 ### Limitations Observed:  
 * Computing has been issue for running corenlp.  
 
