@@ -46,7 +46,9 @@ c.Co-reference resolution systemd.Sentiment Analysis
 <br/>
 **Results:**  
 <br/>
-### Limitations Observed:  
-* Computing has been issue for running corenlp.  
+### Limitations Observed:<br/>  
+* Computing has been issue for running corenlp. <br/>
+* Java Heap Space issues has been persistant. (even after increasing the size of heap memory)<br/>
+* Java Garbage overhead is exceeding despite of increasing heap memory. <br/>
 
 
