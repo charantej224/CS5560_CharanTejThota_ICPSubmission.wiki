@@ -65,6 +65,8 @@ Name entity Recognition<br/>
 <br/>
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/ICP2_2010.png)
 <br/>
+CoReference Resolution<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/CoReference.png)
 Sentiment Analysis
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP2/ICP2_2005.png)
 <br/>
