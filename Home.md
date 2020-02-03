@@ -1,4 +1,6 @@
-CS5560 Knowledge Discovery and Management
+# CS5560 Knowledge Discovery and Management
+
+### WIKI Documentation Links
 
 [ICP1](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/wiki/ICP1)
 <br/>
