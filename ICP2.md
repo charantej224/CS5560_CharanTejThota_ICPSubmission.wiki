@@ -40,7 +40,8 @@ Choose Dataset from the web (a text file)
 **NLP Tasks:**  
 a.Part-of-speech (POS) tagger  
 b.Named entity recognizer (NER)  
-c.Co-reference resolution systemd.Sentiment Analysis  
+c.Co-reference resolution system  
+d.Sentiment Analysis  
 <br/>
 **Source Code:**  
 <br/>
