@@ -6,20 +6,26 @@ In its simplest form, a lexicon is the vocabulary of a person, language, or bran
 
 
 ## Challenges
-**IE: Triplet ExtractionPerform triplet extraction on input sentences**<br/>
-Source
+**IE: Triplet ExtractionPerform triplet extraction on input sentences**<br/><br/>
+_**Source**_<br/><br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP3/Q1/Screenshot%20from%202020-02-09%2019-34-46.png)
+<br/><br/>
+_**Results**_<br/>
 <br/>
-Results
-<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP3/Q1/Screenshot%20from%202020-02-09%2019-34-56.png)
+<br/><br/><br/>
 **WordNet Task:Perform following lexical relations:**<br/>
 1.Hyponym (a more specific concept)<br/>
 2.Hypernym (a more general concept)<br/>
 3.Meronym (denotes a part of something)<br/>
 4.Holonym (denotes a membership to something)<br/>
-5.Entailment (denotes how verbs are involved)<br/>
-Source
-<br/>
-Results
-<br/>
-<br/>
-## Limitations
+5.Entailment (denotes how verbs are involved)<br/><br/>
+_**Source**_<br/><br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP3/Q2/Screenshot%20from%202020-02-09%2019-51-12.png)
+<br/><br/>
+_**Results**_<br/><br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP3/Q2/Screenshot%20from%202020-02-09%2019-51-22.png)
+<br/><br/>
+## Limitations<br/>
+1. Libraries like spacy and textacy has issues generating right set of triplet extraction. However, standford corenlp has picked it at right version.
+
