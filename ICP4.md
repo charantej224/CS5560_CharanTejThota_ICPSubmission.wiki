@@ -19,7 +19,9 @@ Spark RDD filter() function returns a new RDD, containing only the elements that
 It returns a new dataset that contains the distinct elements of the source dataset. It is helpful to remove duplicate data.
 3. Groupby <br/>
 When we use groupBy, the data is shuffled according to the key value K in another RDD. In this transformation, lots of unnecessary data get to transfer over the network.
-**Actions used**<br/>
+<br/>
+
+**Actions used**  
 1. count<br/>
 Action count() returns the number of elements in RDD.
 2. show<br/>
@@ -28,8 +30,7 @@ Show action displays.
 The action collect() is the common and simplest operation that returns our entire RDDs content to driver program. The application of collect() is unit testing where the entire RDD is expected to fit in memory
 _**Source**_<br/><br/>
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP4/Screenshot%20from%202020-02-16%2020-38-18.png)
-<br/><br/>
-_**Results**_<br/>
+_**Results**_<br/><br/>
 
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP4/Screenshot%20from%202020-02-16%2020-44-40.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP4/Screenshot%20from%202020-02-16%2020-44-55.png)
