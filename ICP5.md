@@ -1,46 +1,67 @@
 ## Introduction
-**_Spark_**<br/><br/>
-Spark is a fast and general cluster computing system for Big Data. It provides high-level APIs in Scala, Java, Python, and R, and an optimized engine that supports general computation graphs for data analysis. It also supports a rich set of higher-level tools including Spark SQL for SQL and DataFrames, MLlib for machine learning, GraphX for graph processing, and Spark Streaming for stream processing.
+**_Word2Vec_**<br/><br/>
+Word2vec is a group of related models that are used to produce word embeddings. These models are shallow, two-layer neural networks that are trained to reconstruct linguistic contexts of words. Word2vec takes as its input a large corpus of text and produces a vector space, typically of several hundred dimensions, with each unique word in the corpus being assigned a corresponding vector in the space. Word vectors are positioned in the vector space such that words that share common contexts in the corpus are located close to one another in the space.
+Word2vec was created and published in 2013 by a team of researchers led by Tomas Mikolov at Google and patented.The algorithm has been subsequently analysed and explained by other researchers. Embedding vectors created using the Word2vec algorithm have many advantages compared to earlier algorithms such as latent semantic analysis.
 <br/><br/>
-**_Transformations_**<br/><br/>
-Transformations are such type of operations which are when applied on an RDD it returns a new transformed RDD, the point which is more crucial to note here is transformations on RDDs are evaluated lazily which means that even though we have got a new transformed RDD, that data that is distributed across the nodes is not yet touched, you could also chain multiple RDD’s transformation since after every transformation you would get a new transformed RDD
-<br/><br/>
-**_Actions_**<br/><br/>
-Action are a methods to access the actual data available in an RDD, the result of an action can be taken into the programmatic flow for the resulting data set is large enough to fit in the memory else we also have methods to write it in to various format in the file system at hand, wherever an action is called all the transformation occurs and the data from various nodes is pulled after the transformations, we may only use actions while we deal with a small dataset almost never in production applications
-<br/><br/>
+**_TF-IDF_**<br/><br/>
+Tf-idf stands for term frequency-inverse document frequency, and the tf-idf weight is a weight often used in information retrieval and text mining. This weight is a statistical measure used to evaluate how important a word is to a document in a collection or corpus. The importance increases proportionally to the number of times a word appears in the document but is offset by the frequency of the word in the corpus. Variations of the tf-idf weighting scheme are often used by search engines as a central tool in scoring and ranking a document's relevance given a user query.
 
-## Challenges
-**Apply Transformations and Actions on 3 types of processing**<br/><br/>
-_**Logic**_<br/><br/>
-**Transformation used**<br/>
-1. filter <br/>
-Spark RDD filter() function returns a new RDD, containing only the elements that meet a predicate. It is a narrow operation because it does not shuffle data from one partition to many partitions.
-2. Distinct <br/>
-It returns a new dataset that contains the distinct elements of the source dataset. It is helpful to remove duplicate data.
-3. Groupby <br/>
-When we use groupBy, the data is shuffled according to the key value K in another RDD. In this transformation, lots of unnecessary data get to transfer over the network.
+One of the simplest ranking functions is computed by summing the tf-idf for each query term; many more sophisticated ranking functions are variants of this simple model.
+
+Tf-idf can be successfully used for stop-words filtering in various subject fields including text summarization and classification.
 <br/>
 
-**Actions used**  
-1. count<br/>
-Action count() returns the number of elements in RDD.
-2. show<br/>
-Show action displays. 
-3. collect<br/>
-The action collect() is the common and simplest operation that returns our entire RDDs content to driver program. The application of collect() is unit testing where the entire RDD is expected to fit in memory
-_**Source**_<br/><br/>
-![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP4/Screenshot%20from%202020-02-16%2020-38-18.png)
-_**Results**_<br/><br/>
+## Challenges
+**Generate the output (changesor transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.**<br/><br/>
+_**Input**_<br/>
+5 Abstracts saved in separate filesTasks:<br/><br/>
+***
+Question 1 : <br/>
+Generate the output (changesor transformations in the data) manually when the following tasks are applied on the input text. Show your output in details.
+***
+_**a.Find out the top TF-IDF words for the above input.**_<br/>
+_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q1/Screenshot%20from%202020-02-25%2012-48-10.png)<br/>
+_**Result**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q1/Screenshot%20from%202020-02-25%2012-48-23.png)<br/>
+_**b.Find out the top TF-IDF words for the lemmatized input**_<br/>
+_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q1/Screenshot%20from%202020-02-25%2012-48-42.png)<br/>
+_**Result**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q1/Screenshot%20from%202020-02-25%2012-48-57.png)<br/>
+_**c.Find out the top TF-IDF words for the n-gram based input**_<br/>
+_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q1/Screenshot%20from%202020-02-25%2012-49-12.png)<br/>
+_**Result**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q1/Screenshot%20from%202020-02-25%2012-49-22.png)<br/>
+***
+Question 2 : <br/>
+Write a simple spark program to read a dataset and find the W2V Synonyms for the Top TF-IDF Words
+***
 
-![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP4/Screenshot%20from%202020-02-16%2020-44-40.png)
-![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP4/Screenshot%20from%202020-02-16%2020-44-55.png)
-
+_**a.Try without NLP**_<br/>
+_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q2/Screenshot%20from%202020-02-25%2012-51-02.png)<br/>
+_**Result**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q2/Screenshot%20from%202020-02-25%2012-51-15.png)<br/>
+_**b.Find out the top TF-IDF words for the lemmatized input**_<br/>
+_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q2/Screenshot%20from%202020-02-25%2012-51-24.png)<br/>
+_**Result**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q2/Screenshot%20from%202020-02-25%2012-51-32.png)<br/>
+_**c.Find out the top TF-IDF words for the n-gram based input**_<br/>
+_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q2/Screenshot%20from%202020-02-25%2012-51-43.png)<br/>
+_**Result**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP5/Q2/Screenshot%20from%202020-02-25%2012-51-53.png)<br/>
 
 ## Limitations<br/>
-1. No File Management System - There is no file management system in Apache Spark, need to be integrated with other platforms. So, it depends upon other platforms like Hadoop or any other cloud-based platform for file management system. This is one of the major Apache Spark limitations.
-2. No Real-Time Data Processing - Spark doesn’t support real-time data stream processing fully. In Spark streaming, the live data stream is partitioned into batches, known as Spark RDDs (Resilient Distributed Database). 
+1. TF-IDF <br/>
+It computes document similarity directly in the word-count space, which may be slow for large vocabularies. – It assumes that the counts of different words provide independent evidence of similarity. – It makes no use of semantic similarities between words.
+
+2. Word2Vec <br/>
+Inability to handle unknown or OOV words.No shared representations at sub-word levels.Cannot be used to initialize state-of-the-art architectures
 
 ## References<br/>
-1. https://www.whizlabs.com/blog/apache-spark-limitations/
-2. https://blog.knoldus.com/spark-actions-and-transformations/
-3. https://spark.apache.org/docs/latest/
+1. https://blog.aylien.com/word-embeddings-and-their-challenges/
+2. https://www.cs.toronto.edu/~hinton/csc2515/notes/retrieval.pdf
