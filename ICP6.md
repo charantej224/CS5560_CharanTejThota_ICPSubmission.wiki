@@ -21,7 +21,36 @@ In natural language processing, the latent Dirichlet allocation (LDA) is a gener
 **_2) Write down the differences/similarities you observed while running the model on different number of topics and words._**
 ***
 _**Observations**_
+* **Increase in Length of words**
 <br/>
+With increase in the length of words per each topics, its observed that the overlapping of the topics have been observed. The reason for it is potentially the corpus only have fixed number of words, so when the words are increased in the topics, it appears the same words can be having some level probability to fall under a certain topic. which means same words can be overlapped between topics but ofcourse which would be holding different level of probability. 
+<br/>
+* **Increase in Topics**
+<br/>
+With increase in the topics, in two combinations i.e. length of words increasing or decreasing, I could see with words increasing there is an overlap which can be the reason as state above. But when words are having less topics, then I think only the words with highest probability fall into a topic, which would have segregated with each topics and doesn't seem to have much of overlap.
+
+Below are the various combinations experiment to arrive at above conclusions.
+<br/>
+**Length of words = 4**
+**Number of Topics = 6**
+<br/>
+**Length of words = 4**
+**Number of Topics = 5**
+<br/>
+**Length of words = 6**
+**Number of Topics = 5**
+<br/>
+**Length of words = 6**
+**Number of Topics = 6**
+<br/>
+**Length of words = 6**
+**Number of Topics = 7**
+<br/>
+**Length of words = 6**
+**Number of Topics = 12**
+<br/>
+**Length of words = 1**
+**Number of Topics = 6**
 
 _**Variations**_
 <br/>
