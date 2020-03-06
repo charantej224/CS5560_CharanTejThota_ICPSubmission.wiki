@@ -5,8 +5,14 @@ In natural language processing, the latent Dirichlet allocation (LDA) is a gener
 
 ## Challenges
 1) Find an open source text data and run the source code on this new data with different number of topics and words and show your pyLDAvis visualization.<br/>
-_**Input DataSet**_
-_**Logic**_
-_**Output**_
-
+_**Input DataSet**_<br/>
+[Medical Data Review](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/ICP6/ICP/Sheet_1.csv)
+<br/>
+<br/>_**Logic**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-30-15.png)  
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-30-24.png)  
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-30-33.png)  
+<br/>_**Output**_<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-32-23.png)  
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-34-03.png)  
 2) Write down the differences/similaritiesyou observed while running the model on different number of topics and words.<br/>
