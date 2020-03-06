@@ -22,12 +22,33 @@ In natural language processing, the latent Dirichlet allocation (LDA) is a gener
 ***
 _**Observations**_
 <br/>
-<br/>
+
 _**Variations**_
+<br/>
++ **Length of words = 4**
++ **Number of Topics = 6**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-36-01.png)
+<br/>
++ **Length of words = 4**
++ **Number of Topics = 5**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-36-38.png)
+<br/>
++ **Length of words = 6**
++ **Number of Topics = 5**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-37-08.png)
+<br/>
++ **Length of words = 6**
++ **Number of Topics = 6**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-37-31.png)
+<br/>
++ **Length of words = 6**
++ **Number of Topics = 7**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-37-50.png)
+<br/>
++ **Length of words = 6**
++ **Number of Topics = 12**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-38-45.png)
+<br/>
++ **Length of words = 1**
++ **Number of Topics = 6**
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-39-37.png)
