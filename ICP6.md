@@ -8,9 +8,8 @@ In natural language processing, the latent Dirichlet allocation (LDA) is a gener
 ***
 **_1) Find an open source text data and run the source code on this new data with different number of topics and words and show your pyLDAvis visualization._**
 ***
-
 <br/>_**Input DataSet**_<br/>
-[Medical Data Review](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/ICP6/ICP/Sheet_1.csv)
+[Medical Data Review](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/ICP6/ICP/Sheet_1.csv)<br/>
 <br/>_**Logic**_<br/>
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-30-15.png)  
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-30-24.png)  
@@ -22,6 +21,8 @@ In natural language processing, the latent Dirichlet allocation (LDA) is a gener
 **_2) Write down the differences/similarities you observed while running the model on different number of topics and words._**
 ***
 _**Observations**_
+<br/>
+<br/>
 _**Variations**_
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-36-01.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP6/Screenshot%20from%202020-03-05%2020-36-38.png)
