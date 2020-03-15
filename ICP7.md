@@ -11,6 +11,13 @@ c.Report the triplets<br/>
 
 2.Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)<br/>
 ***
+### Design
+Two types of classes<br/>
+Parent Class: Animals<br/>
+Sub-Classes: Wild - Instances(Lion, Tiger),Pets - Instances (Dog, Cat)<br/>
+Parent Class: Food<br/>
+Sub-Classes: Hunt - Instances (Deer,Impala), Home-Cooked - Instances: (Cooked_chicken ,Cooked_fish)<br/>
+<br/>
 ### Results
 **Entity Relation Ships**
 <br/>
