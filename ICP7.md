@@ -12,7 +12,15 @@ c.Report the triplets<br/>
 2.Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)<br/>
 ***
 ### Results
-
+**Entity Relation Ships**
+<br/>
+<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP7/Screenshot%20from%202020-03-14%2021-24-00.png)
+**Triplets**
+<br/>
+<br/>
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP7/Screenshot%20from%202020-03-15%2013-24-33.png)
 ### Conclusion
+Computer can do processing based on standard system. But in language or context, there are no standard. Because of not only culture, but also peoples, it can be difference. One of philosopher said that “Truth is in sentence, not object.”. Sentence is build up from language. And language does not have standard. That is why there are no absolute truth. After we agree this one, NLP can be more developing.
 ### Reference:
 1. https://en.wikipedia.org/wiki/Ontology_learning
