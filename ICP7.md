@@ -3,6 +3,16 @@ Ontology learning (ontology extraction, ontology generation, or ontology acquisi
 
 Typically, the process starts by extracting terms and concepts or noun phrases from plain text using linguistic processors such as part-of-speech tagging and phrase chunking. Then statistical[1] or symbolic[2][3] techniques are used to extract relation signatures, often based on pattern-based[4] or definition-based[5] hypernym extraction techniques.
 ### Challenges
+***
+1. Create your own ontology using Protégé tool and:<br/>
+a.Report the entities<br/>
+b.Report the predicates<br/>
+c.Report the triplets<br/>
+
+2.Display your ontology using VOWL (http://www.visualdataweb.de/webvowl/)<br/>
+***
+### Results
+
 ### Conclusion
 ### Reference:
 1. https://en.wikipedia.org/wiki/Ontology_learning
