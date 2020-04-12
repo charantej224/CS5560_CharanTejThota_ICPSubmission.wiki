@@ -18,22 +18,22 @@ Naive Bayes model is easy to build and particularly useful for very large data s
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-47-00.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-47-07.png)
 ***
-  **Result and Prediction for Data with Split as Train - 80% Test - 20%**  
+  **Result and Prediction for Data with Split as Train - 80% Test - 20% (with Changed Input Feeds)**  
 ***
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-49-53.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-50-10.png)
 ***
-  **Result and Prediction for Data with Split as Train - 70% Test - 30%**  
+  **Result and Prediction for Data with Split as Train - 70% Test - 30% (with Changed Input Feeds)**  
 ***
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-50-31.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-50-48.png)
 ***
-  **Result and Prediction for Data with Split as  Train - 60% Test - 40%**  
+  **Result and Prediction for Data with Split as  Train - 60% Test - 40% (with Changed Input Feeds)**  
 ***
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-52-15.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-52-25.png)
 ***
-  **Result and Prediction for Data with Split as  Train - 50% Test - 50%**  
+  **Result and Prediction for Data with Split as  Train - 50% Test - 50% (with Changed Input Feeds)**  
 ***
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-52-42.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-52-51.png)
