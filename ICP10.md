@@ -38,4 +38,6 @@ Naive Bayes model is easy to build and particularly useful for very large data s
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-52-42.png)
 ![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2018-52-51.png)
 ## Comparison
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2019-28-49.png)
+![](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/blob/master/Documentation/ICP10/Screenshot%20from%202020-04-11%2019-28-39.png)
 ## References
