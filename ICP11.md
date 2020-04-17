@@ -144,12 +144,16 @@ CNNNet(
   (fc2): Linear(in_features=500, out_features=10, bias=True)
   (dropout): Dropout(p=0.25, inplace=False)
 )
-```<br/>
+```
+<br/>
+  
 
 **Any other observation that you have made**  
 1. Change in more epochs has resulted in better performance of the testing, training and validation losses.
 2. dropout increased to 50% has shown betterment about 5% improvment with cifar dataset.
 3. using GPU has helped me to run the model more swiftly and fastly.
+
+  
 
 ## References
 * https://en.wikipedia.org/wiki/Convolutional_neural_network
