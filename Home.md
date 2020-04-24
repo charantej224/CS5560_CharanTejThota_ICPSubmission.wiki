@@ -21,3 +21,7 @@
 No ICP9
 <br/>
 [ICP10](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/wiki/ICP10)
+<br/>
+[ICP11](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/wiki/ICP11)
+<br/>
+[ICP12](https://github.com/charantej224/CS5560_CharanTejThota_ICPSubmission/wiki/ICP12)
